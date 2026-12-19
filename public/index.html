@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gym Workout Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body data-page="dashboard">
+
+  <!-- Fixed Left Sidebar Navigation Bar -->
+  <aside class="sidebar">
+    <div class="sidebar-title">Dashboard</div>
+    <nav class="menu">
+      <a href="index.html" class="active">Dashboard</a>
+      <a href="WorkoutPlan.html">Plan Workout</a>
+      <a href="Track.html">Track</a>
+      <a href="LogIn.html" id="nav-login">Login</a>
+    </nav>
+  </aside>
+
+  <!-- Main Scrollable Dashboard Area -->
+  <main class="main-container">
+    <div class="dashboard-grid">
+
+      <div class="left-section">
+
+        <!-- Top Large Box: today's planned workout -->
+        <div class="glass-card top-box">
+          <h2 id="today-title">Today</h2>
+          <p class="muted">Your planned exercises for today. Press Log when you finish one.</p>
+          <ul class="list" id="today-list"></ul>
+        </div>
+
+        <!-- Bottom 3 Profile Cards: click one to add that routine to today's plan -->
+        <div class="cards-grid">
+
+          <a class="glass-card profile-card" href="WorkoutPlan.html?template=strength">
+            <div class="profile-avatar">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+              </svg>
+            </div>
+            <div class="profile-info">
+              <h3 class="profile-name">Profile 1</h3>
+              <p class="profile-role">Strength &amp; Conditioning</p>
+              <span class="hint">Add to today's plan</span>
+            </div>
+          </a>
+
+          <a class="glass-card profile-card" href="WorkoutPlan.html?template=cardio">
+            <div class="profile-avatar">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+              </svg>
+            </div>
+            <div class="profile-info">
+              <h3 class="profile-name">Profile 2</h3>
+              <p class="profile-role">Endurance &amp; Cardio</p>
+              <span class="hint">Add to today's plan</span>
+            </div>
+          </a>
+
+          <a class="glass-card profile-card" href="WorkoutPlan.html?template=mobility">
+            <div class="profile-avatar">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+              </svg>
+            </div>
+            <div class="profile-info">
+              <h3 class="profile-name">Profile 3</h3>
+              <p class="profile-role">Mobility &amp; Recovery</p>
+              <span class="hint">Add to today's plan</span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+
+      <!-- Right Tall Panel: weekly stats + recent activity -->
+      <aside class="glass-card right-panel">
+        <h2>This Week</h2>
+        <div class="stats" id="stats"></div>
+        <h2>Recent Activity</h2>
+        <ul class="list" id="recent"></ul>
+      </aside>
+
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

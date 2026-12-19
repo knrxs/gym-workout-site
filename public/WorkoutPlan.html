@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan Workout</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body data-page="plan">
+
+  <aside class="sidebar">
+    <div class="sidebar-title">Dashboard</div>
+    <nav class="menu">
+      <a href="index.html">Dashboard</a>
+      <a href="WorkoutPlan.html" class="active">Plan Workout</a>
+      <a href="Track.html">Track</a>
+      <a href="LogIn.html" id="nav-login">Login</a>
+    </nav>
+  </aside>
+
+  <main class="main-container">
+    <div class="page-stack">
+
+      <section class="glass-card">
+        <h1>Plan Workout</h1>
+        <p class="muted">Pick a day, then add exercises or a quick template. Your plan is saved in this browser.</p>
+        <div class="tabs" id="day-tabs"></div>
+      </section>
+
+      <section class="glass-card">
+        <h2 id="plan-day-title">Plan</h2>
+        <ul class="list" id="plan-list"></ul>
+
+        <form class="row" id="plan-form">
+          <input name="exercise" placeholder="Exercise (e.g. Bench Press)" required>
+          <input name="sets" type="number" min="1" placeholder="Sets" required>
+          <input name="reps" type="number" min="1" placeholder="Reps" required>
+          <input name="weight" type="number" min="0" step="0.5" placeholder="kg">
+          <button type="submit" class="mini primary">Add</button>
+        </form>
+
+        <h2>Quick templates</h2>
+        <p class="muted" id="plan-msg">Adds a ready-made set of exercises to the selected day.</p>
+        <div class="tabs" id="templates"></div>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

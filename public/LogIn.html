@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log In</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body data-page="login">
+
+  <main class="auth-wrap">
+    <form class="glass-card auth-card" id="login-form">
+      <h1 id="login-title">Welcome back</h1>
+      <p class="muted">Log in to see your plan and progress.</p>
+      <input name="username" id="name-field" placeholder="Name" maxlength="40" autocomplete="name" hidden>
+      <input name="email" type="email" placeholder="Email" required maxlength="254" autocomplete="email">
+      <input name="password" type="password" placeholder="Password (8+ characters)" required maxlength="128" autocomplete="current-password">
+      <p class="error" id="auth-error" role="alert"></p>
+      <button type="submit" class="primary" id="submit-btn">Log in</button>
+      <button type="button" id="toggle">New here? Create an account</button>
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

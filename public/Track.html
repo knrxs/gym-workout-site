@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Track Workouts</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body data-page="track">
+
+  <aside class="sidebar">
+    <div class="sidebar-title">Dashboard</div>
+    <nav class="menu">
+      <a href="index.html">Dashboard</a>
+      <a href="WorkoutPlan.html">Plan Workout</a>
+      <a href="Track.html" class="active">Track</a>
+      <a href="LogIn.html" id="nav-login">Login</a>
+    </nav>
+  </aside>
+
+  <main class="main-container">
+    <div class="page-stack">
+
+      <section class="glass-card">
+        <h1>Track</h1>
+        <p class="muted">Log what you actually lifted. <span id="track-summary"></span></p>
+        <form class="row" id="log-form">
+          <input name="date" type="date" required aria-label="Date">
+          <input name="exercise" list="ex-names" placeholder="Exercise" required>
+          <datalist id="ex-names"></datalist>
+          <input name="sets" type="number" min="1" placeholder="Sets" required>
+          <input name="reps" type="number" min="1" placeholder="Reps" required>
+          <input name="weight" type="number" min="0" step="0.5" placeholder="kg">
+          <button type="submit" class="mini primary">Log</button>
+        </form>
+      </section>
+
+      <section class="glass-card">
+        <h2>History</h2>
+        <div class="scroll">
+          <table>
+            <thead>
+              <tr><th>Date</th><th>Exercise</th><th>Sets × Reps</th><th>Weight</th><th>Volume (kg)</th><th></th></tr>
+            </thead>
+            <tbody id="log-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

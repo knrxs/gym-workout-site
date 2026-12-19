@@ -1,0 +1,78 @@
+/* Extra styles for the finished pages. Loaded AFTER style.css so nothing in style.css had to change. */
+
+/* Sidebar links (same look as your sidebar buttons) */
+.menu a {
+  display: flex; align-items: center; box-sizing: border-box; width: 100%;
+  background-color: #050505; color: #fff; font-size: 14px; padding: 12px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.05); border-radius: 5px; text-decoration: none;
+  transform-origin: left center;
+  transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+.menu a:hover { transform: scale(1.05); background-color: #1a1a1a; border-color: rgba(255, 255, 255, 0.2); }
+.menu a.active { background-color: #1a1a1a; border-color: rgba(255, 255, 255, 0.35); }
+
+/* Typography */
+h1, h2 { margin: 0 0 6px; }
+h1 { font-size: 24px; }
+h2 { font-size: 18px; }
+.muted { color: #a0a0a0; font-size: 13px; margin: 0 0 16px; }
+.muted-inline { color: #a0a0a0; font-size: 13px; white-space: nowrap; }
+.hint { font-size: 11px; color: #707070; margin-top: 6px; }
+a.profile-card { text-decoration: none; }
+
+/* Layout helpers */
+.page-stack { display: flex; flex-direction: column; gap: 20px; max-width: 900px; }
+.top-box, .right-panel { display: flex; flex-direction: column; }
+.scroll { overflow-x: auto; }
+
+/* Lists */
+.list { list-style: none; margin: 0 0 20px; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.list li {
+  display: flex; align-items: center; gap: 12px; padding: 10px 14px; font-size: 14px;
+  background: rgba(5, 5, 5, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px;
+}
+.list .grow { flex: 1; }
+.empty { color: #a0a0a0; font-size: 14px; }
+.empty a { color: #fff; }
+
+/* Buttons */
+button.mini { width: auto; padding: 6px 12px; font-size: 12px; flex-shrink: 0; justify-content: center; }
+button.mini:disabled { opacity: 0.5; cursor: default; transform: none; }
+button.del:hover { border-color: #ff6b6b; color: #ff6b6b; }
+button.primary { background: #fff; color: #050505; font-weight: bold; justify-content: center; }
+button.primary:hover { background: #e6e6e6; }
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.tabs button { width: auto; padding: 8px 14px; font-size: 13px; }
+.tabs button.active, .tabs button.active:hover { background: #fff; color: #050505; }
+
+/* Forms */
+input {
+  background: #050505; color: #fff; border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 5px;
+  padding: 10px 12px; font-size: 14px; font-family: inherit; box-sizing: border-box; min-width: 0; color-scheme: dark;
+}
+input:focus { outline: none; border-color: rgba(255, 255, 255, 0.5); }
+form.row { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0; }
+form.row input { flex: 1 1 90px; }
+form.row input[name="exercise"] { flex: 3 1 180px; }
+input.w { width: 72px; flex: none; padding: 6px 8px; }
+
+/* Stats */
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 22px; }
+.stat { background: rgba(5, 5, 5, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 12px; }
+.stat b { display: block; font-size: 22px; }
+.stat span { font-size: 12px; color: #a0a0a0; }
+
+/* Table */
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+th { color: #a0a0a0; font-weight: normal; font-size: 12px; }
+
+/* Login */
+.auth-wrap { margin: auto; width: 100%; max-width: 380px; padding: 24px; box-sizing: border-box; }
+.auth-card { display: flex; flex-direction: column; gap: 12px; padding: 28px; }
+.auth-card .muted { margin-bottom: 4px; }
+.auth-card button { justify-content: center; }
+
+/* Messages */
+.toast { position: fixed; right: 20px; bottom: 20px; z-index: 50; background: #fff; color: #050505; padding: 12px 16px; border-radius: 8px; font-size: 14px; max-width: 320px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); }
+.error { color: #ff8a8a; font-size: 13px; margin: 0; min-height: 1em; }
